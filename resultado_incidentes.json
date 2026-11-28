@@ -6369,5 +6369,18 @@
     "ID": "incidents/30kxqqlz6hwf",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Nov 28, 09:11 - 10:22 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Banco de Chile Intermittences - FLOID",
+    "Periodo": "Nov 06, 10:05 PM - Nov 28, 05:30 PM VET",
+    "Resumen": "This incident has been resolved.\n\nHistorial:\nResolved: This incident has been resolved.\nIdentified: Intermittent service disruptions have been detected. As a result, FLOID has temporarily disabled related bank transactions until the situation is resolved and operations return to normal.",
+    "Estado": "Resolved: This incident has been resolved.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 31405,
+    "Pendiente": "NO",
+    "ID": "incidents/gt5n0s2ftmhw",
+    "Asignado": "Merlis M",
+    "Periodo_Raw": "Nov 6, 23:05 - Nov 28, 18:30 GMT-03:00"
   }
 ]
