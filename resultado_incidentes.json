@@ -6408,5 +6408,18 @@
     "ID": "incidents/6p4wxy599nq3",
     "Asignado": "Luis G",
     "Periodo_Raw": "Dec 1, 07:00 - 08:00 UTC"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Intermittences - FINTOC Chile",
+    "Periodo": "Nov 26, 06:31 PM - Dec 01, 09:47 AM VET",
+    "Resumen": "The incident affecting transactions processed through Fintoc with Banco Estado, Banco Santander, Scotiabank, and Banco Itau has been resolved. All affected services are now operating normally, and transactions are being processed successfully.\n\nHistorial:\nResolved: The incident affecting transactions processed through Fintoc with Banco Estado, Banco Santander, Scotiabank, and Banco Itau has been resolved. All affected services are now operating normally, and transactions are being processed successfully.\nIdentified: We are currently experiencing a disruption affecting transactions processed through Fintoc with Banco Estado, Banco Santander, Scotiabank and Banco Itau. Transactions with these banks are not being completed at this time. Our team is working to restore normal service and will share updates as they become available.",
+    "Estado": "Resolved: The incident affecting transactions processed through Fintoc with Banco Estado, Banco Santander, Scotiabank, and Banco Itau has been resolved. All affected services are now operating normally, and transactions are being processed successfully.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 6676,
+    "Pendiente": "NO",
+    "ID": "incidents/wjsbgphpw1zs",
+    "Asignado": "Luis G",
+    "Periodo_Raw": "Nov 26, 19:31 - Dec 1, 10:47 GMT-03:00"
   }
 ]
