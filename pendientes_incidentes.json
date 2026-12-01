@@ -11,5 +11,18 @@
     "ID": "incidents/wjsbgphpw1zs",
     "Asignado": "Luis G",
     "Periodo_Raw": "Nov 26, 19:31 GMT-03:00"
+  },
+  {
+    "Proveedor": "Directa24",
+    "Titulo": "[Scheduled] D24 - Scheduled Maintenance Window",
+    "Periodo": "Dec 01, 03:00 AM VET",
+    "Resumen": "Scheduled maintenance is currently in progress. We will provide updates as necessary.\n\nHistorial:\nIn progress: Scheduled maintenance is currently in progress. We will provide updates as necessary.\nScheduled: We would like to inform you that we are scheduling a maintenance window on Tuesday, December 1th, between 07:00 and 08:00 AM UTC. We will be using this window to perform routine maintenance activities on our infrastructure. Within this period, our Cashin and Cashout APIs, as well as our back office, may experience intermittent issues.",
+    "Estado": "In progress: Scheduled maintenance is currently in progress. We will provide updates as necessary.",
+    "Componentes": "This scheduled maintenance affects: Cashin APIs, Cashout APIs, and Merchants Portal.",
+    "Duracion_Minutos": "30",
+    "Pendiente": "SI",
+    "ID": "incidents/6p4wxy599nq3",
+    "Asignado": "Luis G",
+    "Periodo_Raw": "Dec 1, 07:00 UTC"
   }
 ]
