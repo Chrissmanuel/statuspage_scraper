@@ -1,15 +1,1 @@
-[
-  {
-    "Proveedor": "Alps",
-    "Titulo": "Payment intermittences with Banco Falabella",
-    "Periodo": "Dec 02, 09:25 AM VET",
-    "Resumen": "We are seeing intermittent failures on payments with Banco Falabella. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Estado": "Investigating: We are seeing intermittent failures on payments with Banco Falabella. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Componentes": "This incident affects: Payin (Chile).",
-    "Duracion_Minutos": "80",
-    "Pendiente": "SI",
-    "ID": "incidents/lr2cp2b7wwlg",
-    "Asignado": "Luis G",
-    "Periodo_Raw": "Dec 2, 10:25 GMT-03:00"
-  }
-]
+[]
