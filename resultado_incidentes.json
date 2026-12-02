@@ -6460,5 +6460,18 @@
     "ID": "incidents/lr2cp2b7wwlg",
     "Asignado": "Luis G",
     "Periodo_Raw": "Dec 2, 10:25 - 11:52 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco BCI",
+    "Periodo": "Dec 02, 12:40 PM - 01:49 PM VET",
+    "Resumen": "Payments with Banco BCI have returned to normal operation.\n\nHistorial:\nResolved: Payments with Banco BCI have returned to normal operation.\nInvestigating: We are seeing intermittent failures on payments with Banco BCI. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: Payments with Banco BCI have returned to normal operation.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 69,
+    "Pendiente": "NO",
+    "ID": "incidents/20wnfq5c8w0r",
+    "Asignado": "Merlis M",
+    "Periodo_Raw": "Dec 2, 13:40 - 14:49 GMT-03:00"
   }
 ]
