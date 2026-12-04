@@ -6525,5 +6525,18 @@
     "ID": "incidents/h29rz750ql6z",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 3, 22:00 - Dec 4, 06:00 GMT-03:00"
+  },
+  {
+    "Proveedor": "Directa24",
+    "Titulo": "Mexico - OXXO - Maintenance",
+    "Periodo": "Dec 04, 05:37 AM - 10:51 AM VET",
+    "Resumen": "The scheduled maintenance has been completed.\n\nHistorial:\nResolved: The scheduled maintenance has been completed.\nIdentified: We would like to inform you that our payment method OXXO is undergoing internal maintenance. During this time, the payment service through this method may experience intermittent issues when creating and approving transactions. The maintenance is expected to conclude at 12:00 UTC.",
+    "Estado": "Resolved: The scheduled maintenance has been completed.",
+    "Componentes": "This incident affected: Payment methods (Mexico - OXXO).",
+    "Duracion_Minutos": 314,
+    "Pendiente": "NO",
+    "ID": "incidents/tn7w6m9sbn8r",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 4, 09:37 - 14:51 UTC"
   }
 ]
