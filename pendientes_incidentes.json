@@ -6,7 +6,7 @@
     "Resumen": "We would like to inform you that our payment method OXXO is undergoing internal maintenance. During this time, the payment service through this method may experience intermittent issues when creating and approving transactions. The maintenance is expected to conclude at 12:00 UTC.",
     "Estado": "Identified: We would like to inform you that our payment method OXXO is undergoing internal maintenance. During this time, the payment service through this method may experience intermittent issues when creating and approving transactions. The maintenance is expected to conclude at 12:00 UTC.",
     "Componentes": "This incident affects: Payment methods (Mexico - OXXO).",
-    "Duracion_Minutos": "53",
+    "Duracion_Minutos": "68",
     "Pendiente": "SI",
     "ID": "incidents/tn7w6m9sbn8r",
     "Asignado": "Airam S",
