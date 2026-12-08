@@ -6590,5 +6590,18 @@
     "ID": "incidents/gqkkb02rx1tx",
     "Asignado": "Airam S",
     "Periodo_Raw": "Dec 6, 22:00 - Dec 7, 06:00 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco de Chile",
+    "Periodo": "Dec 07, 11:18 PM - Dec 08, 12:37 AM VET",
+    "Resumen": "Payments with Banco de Chile have returned to normal operation.\n\nHistorial:\nResolved: Payments with Banco de Chile have returned to normal operation.\nInvestigating: We are seeing intermittent failures on payments with Banco de Chile. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: Payments with Banco de Chile have returned to normal operation.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 79,
+    "Pendiente": "NO",
+    "ID": "incidents/s4fx26tk1wdk",
+    "Asignado": "Luis G",
+    "Periodo_Raw": "Dec 8, 00:18 - 01:37 GMT-03:00"
   }
 ]
