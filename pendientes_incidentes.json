@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco BCI",
+    "Periodo": "Dec 09, 02:12 PM VET",
+    "Resumen": "We are seeing intermittent failures on payments with Banco BCI. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Investigating: We are seeing intermittent failures on payments with Banco BCI. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Componentes": "This incident affects: Payin (Chile).",
+    "Duracion_Minutos": "34",
+    "Pendiente": "SI",
+    "ID": "incidents/bx55k73n19jh",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 9, 15:12 GMT-03:00"
+  }
+]
