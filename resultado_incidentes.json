@@ -6629,5 +6629,18 @@
     "ID": "incidents/96cwjv4nhrk2",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 8, 22:00 - Dec 9, 06:00 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco BCI",
+    "Periodo": "Dec 09, 02:12 PM - 08:12 PM VET",
+    "Resumen": "We have received no further reports of failures on payments with Banco BCI and are closing this incident.\n\nHistorial:\nResolved: We have received no further reports of failures on payments with Banco BCI and are closing this incident.\nInvestigating: We are seeing intermittent failures on payments with Banco BCI. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: We have received no further reports of failures on payments with Banco BCI and are closing this incident.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 360,
+    "Pendiente": "NO",
+    "ID": "incidents/bx55k73n19jh",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 9, 15:12 - 21:12 GMT-03:00"
   }
 ]
