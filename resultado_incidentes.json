@@ -6733,5 +6733,18 @@
     "ID": "incidents/hvc0578dhvl1",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 13, 23:57 - Dec 14, 05:57 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "[Scheduled] Scheduled Maintenance Notice SAFETYPAY",
+    "Periodo": "Dec 14, 02:00 AM - 10:00 AM VET",
+    "Resumen": "The scheduled maintenance has been completed.\n\nHistorial:\nCompleted: The scheduled maintenance has been completed.\nIn progress: Scheduled maintenance is currently in progress. We will provide updates as necessary.\nUpdate: We will be undergoing scheduled maintenance during this time.\nScheduled: SafetyPay will perform scheduled maintenance on December 14, 2026, from 03:00 to 11:00 (GMT-3). Affected currencies: CLP, PEN and MXN. During this window, SafetyPay expects two service interruptions of approximately one hour each. The exact times of these interruptions have not been confirmed. Partial service degradation may also occur throughout the maintenance window. We will update this notice once the maintenance has been completed. If you have any questions, please contact support@alps.cl.",
+    "Estado": "Completed: The scheduled maintenance has been completed.",
+    "Componentes": "This scheduled maintenance affected: Payin (Chile, Mexico, Peru).",
+    "Duracion_Minutos": 480,
+    "Pendiente": "NO",
+    "ID": "incidents/m57cq2v2h94s",
+    "Asignado": "Merlis M",
+    "Periodo_Raw": "Dec 14, 03:00 - 11:00 GMT-03:00"
   }
 ]
