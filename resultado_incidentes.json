@@ -6785,5 +6785,18 @@
     "ID": "incidents/n4r418ygdr00",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 16, 23:09 - 23:52 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "[Scheduled] Scheduled Maintenance Notice FINTOC Mexico",
+    "Periodo": "Dec 17, 03:00 AM - 04:00 AM VET",
+    "Resumen": "The scheduled maintenance has been completed.\n\nHistorial:\nCompleted: The scheduled maintenance has been completed.\nIn progress: Scheduled maintenance is currently in progress. We will provide updates as necessary.\nScheduled: FINTOC Mexico will be performing scheduled maintenance on its platform on December 17, 2026, between 4:00 AM and 5:00 AM (UTC-6). During this maintenance window, the SPEI service will be temporarily unavailable. We recommend planning your operations accordingly. If you have any questions, please contact us at support@alps.cl",
+    "Estado": "Completed: The scheduled maintenance has been completed.",
+    "Componentes": "This scheduled maintenance affected: Payin (Mexico).",
+    "Duracion_Minutos": 60,
+    "Pendiente": "NO",
+    "ID": "incidents/byg4hw0ydd10",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 17, 04:00 - 05:00 GMT-03:00"
   }
 ]
