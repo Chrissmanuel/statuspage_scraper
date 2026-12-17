@@ -6798,5 +6798,18 @@
     "ID": "incidents/byg4hw0ydd10",
     "Asignado": "Airam S",
     "Periodo_Raw": "Dec 17, 04:00 - 05:00 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "[Scheduled] Scheduled Maintenance Notice FINTOC",
+    "Periodo": "Dec 17, 06:00 AM - 07:00 AM VET",
+    "Resumen": "The scheduled maintenance has been completed.\n\nHistorial:\nCompleted: The scheduled maintenance has been completed.\nIn progress: Scheduled maintenance is currently in progress. We will provide updates as necessary.\nScheduled: FINTOC will be performing scheduled maintenance on its platform on December 17, between 07:00 and 08:00 (UTC-3). During this maintenance window, transactions processed through FINTOC may experience intermittent disruptions. We recommend planning your operations accordingly. If you have any questions, please contact us at support@alps.cl.",
+    "Estado": "Completed: The scheduled maintenance has been completed.",
+    "Componentes": "This scheduled maintenance affected: Payin (Chile).",
+    "Duracion_Minutos": 60,
+    "Pendiente": "NO",
+    "ID": "incidents/4bxn08j5hhgb",
+    "Asignado": "Luis G",
+    "Periodo_Raw": "Dec 17, 07:00 - 08:00 GMT-03:00"
   }
 ]
