@@ -6824,5 +6824,18 @@
     "ID": "incidents/rdtmbt82566h",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 17, 11:38 - 16:37 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco Santander",
+    "Periodo": "Dec 18, 01:39 AM - 02:16 AM VET",
+    "Resumen": "Payments with Banco Santander have returned to normal operation.\n\nHistorial:\nResolved: Payments with Banco Santander have returned to normal operation.\nInvestigating: We are seeing intermittent failures on payments with Banco Santander. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: Payments with Banco Santander have returned to normal operation.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 37,
+    "Pendiente": "NO",
+    "ID": "incidents/2nvl9cm0pc5j",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 18, 02:39 - 03:16 GMT-03:00"
   }
 ]
