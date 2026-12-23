@@ -1,15 +1,1 @@
-[
-  {
-    "Proveedor": "Alps",
-    "Titulo": "Payment intermittences with Banco Santander",
-    "Periodo": "Dec 23, 09:24 AM VET",
-    "Resumen": "We are seeing intermittent failures on payments with Banco Santander. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Estado": "Investigating: We are seeing intermittent failures on payments with Banco Santander. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Componentes": "This incident affects: Payin (Chile).",
-    "Duracion_Minutos": "306",
-    "Pendiente": "SI",
-    "ID": "incidents/tc27klnzq6k3",
-    "Asignado": "Airam S",
-    "Periodo_Raw": "Dec 23, 10:24 GMT-03:00"
-  }
-]
+[]
