@@ -6,7 +6,7 @@
     "Resumen": "Payins and payouts in Chile are suspended until further notice. This is a regulatory compliance measure, not a technical failure. Transactions that were not completed before the suspension will not be processed. Other countries are not affected. For more details, please contact your account manager or write to legal@alps.cl. We will share a new update on Monday, December 28.",
     "Estado": "Identified: Payins and payouts in Chile are suspended until further notice. This is a regulatory compliance measure, not a technical failure. Transactions that were not completed before the suspension will not be processed. Other countries are not affected. For more details, please contact your account manager or write to legal@alps.cl. We will share a new update on Monday, December 28.",
     "Componentes": "This incident affects: Payout (Chile) and Payin (Chile).",
-    "Duracion_Minutos": "58",
+    "Duracion_Minutos": "73",
     "Pendiente": "SI",
     "ID": "incidents/2gcm3590mttd",
     "Asignado": "Merlis M",
