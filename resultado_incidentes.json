@@ -6902,5 +6902,18 @@
     "ID": "incidents/ltlp1jr7f6fw",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 24, 22:54 - Dec 25, 01:27 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco Estado",
+    "Periodo": "Dec 29, 11:40 PM - Dec 30, 12:16 AM VET",
+    "Resumen": "Payments with Banco Estado have returned to normal operation.\n\nHistorial:\nResolved: Payments with Banco Estado have returned to normal operation.\nInvestigating: We are seeing intermittent failures on payments with Banco Estado. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: Payments with Banco Estado have returned to normal operation.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 36,
+    "Pendiente": "NO",
+    "ID": "incidents/fq8w1sxkjydq",
+    "Asignado": "Airam S",
+    "Periodo_Raw": "Dec 30, 00:40 - 01:16 GMT-03:00"
   }
 ]
