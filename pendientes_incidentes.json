@@ -11,18 +11,5 @@
     "ID": "incidents/2gcm3590mttd",
     "Asignado": "Merlis M",
     "Periodo_Raw": "Dec 24, 18:47 GMT-03:00"
-  },
-  {
-    "Proveedor": "Alps",
-    "Titulo": "Payment intermittences with Banco Scotiabank",
-    "Periodo": "Dec 31, 08:13 AM VET",
-    "Resumen": "We are seeing intermittent failures on payments with Banco Scotiabank. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Estado": "Investigating: We are seeing intermittent failures on payments with Banco Scotiabank. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
-    "Componentes": "This incident affects: Payin (Chile).",
-    "Duracion_Minutos": "32",
-    "Pendiente": "SI",
-    "ID": "incidents/tylvkg3nd5sj",
-    "Asignado": "Luis G",
-    "Periodo_Raw": "Dec 31, 09:13 GMT-03:00"
   }
 ]

@@ -6915,5 +6915,18 @@
     "ID": "incidents/fq8w1sxkjydq",
     "Asignado": "Airam S",
     "Periodo_Raw": "Dec 30, 00:40 - 01:16 GMT-03:00"
+  },
+  {
+    "Proveedor": "Alps",
+    "Titulo": "Payment intermittences with Banco Scotiabank",
+    "Periodo": "Dec 31, 08:13 AM - 09:00 AM VET",
+    "Resumen": "Payments with Banco Scotiabank have returned to normal operation.\n\nHistorial:\nResolved: Payments with Banco Scotiabank have returned to normal operation.\nInvestigating: We are seeing intermittent failures on payments with Banco Scotiabank. Some payment attempts through this bank may fail or take longer than usual to complete. Payments through other banks are not affected. We will post an update within 30 minutes.",
+    "Estado": "Resolved: Payments with Banco Scotiabank have returned to normal operation.",
+    "Componentes": "This incident affected: Payin (Chile).",
+    "Duracion_Minutos": 47,
+    "Pendiente": "NO",
+    "ID": "incidents/tylvkg3nd5sj",
+    "Asignado": "Luis G",
+    "Periodo_Raw": "Dec 31, 09:13 - 10:00 GMT-03:00"
   }
 ]
